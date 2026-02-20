@@ -1,0 +1,34 @@
+======================================================
+criar prefab da torre [E]
+criar os botões de melhoria da torre [E]
+integrar playerlife com gamemanager [E]
+ajeitar colisor do ataque do player [E]
+ajeitar a vila, colocar tiles para diferenciar - com colisor [E]
+
+==========================ATUALIZAÇÃO FUTURA============================
+refatorar o codigo do player, criando um playerBrain e integrando os scripts nele, facilitando a loja e as animações
+mudar o drop rate, vida e dano dos inimigos usando o scriptableobject
+criar outros inimigos, como boss, elite e range
+criar NPC que corta madeira
+criar animação de cortar a arvore para a arvore
+arrumar alguma função para pesca e ter um NPC para isso
+melhorar a HUD
+audio para as funções de cortar, apanhar, morrer, e background
+animação das arvoes , colocar mais detalhes, como folhas caindo
+função para colocar armadilhas, como espinhos, ou buracos
+função para melhorar as casas, influencia nos NPCs, ou na defesa da vila
+opção de trocar o disparo da torre - flechas grandes dano maior, bombas dano area, flexas rapidas dano menor
+melhorar sistema de morte ao chamar a tela de game over
+criar sistema de salvar o progresso usando Unity Cloud Save System --> atualmente usando PlayerPrefs
+melhorar função de spawn de cura
+colocar baus no mapa - vida ou moeda, usar o mesmo script do spawn de coletaveis, criar função paralela
+==============FEITO / POREM TEM QUE APRIMORAR===============================
+loja
+melhorar UI
+vida do portão
+Colocar colisores no tiles, não esquecer sprite atlas
+Trocar todos os sprites, preciso de sprites de personagem 8direções
+
+==========LEGENDAS===================================
+
+[E] = Deve ser feito antes de lançar para teste aberto
